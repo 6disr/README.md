@@ -8,13 +8,10 @@
 
 ---
 
-### // whoami
+### // info
 
 ```
 Dev. 
-Builder. 
-Break-and-fix enjoyer.
-Occasionally sleep. 
 ```
 
 ```
